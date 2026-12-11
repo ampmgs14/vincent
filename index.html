@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Sometype+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="wall-page">
   <header class="site-header">
     <a href="index.html" class="site-brand">Vincent</a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -24,14 +24,174 @@
   <nav class="nav-drawer" id="navDrawer" aria-label="Main navigation">
     <ul class="nav-list">
       <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="collection.html">Collection</a></li>
+      <li><a href="letters.html">Paintings &amp; Letters</a></li>
       <li><a href="timeline.html">Timeline</a></li>
       <li><a href="quotes.html">Quotes</a></li>
     </ul>
   </nav>
 
-  <main class="hero">
-    <h1 class="hero-title">Vincent</h1>
+  <main class="home-main">
+    <section class="home-intro">
+      <h1 class="home-title">
+        <img src="assets/images/wall/signature.svg.webp" alt="Vincent" class="signature-img"><span class="title-comma">,</span> <span>in His Own Ink</span>
+      </h1>
+    </section>
+
+    <section class="gallery-wall" aria-label="Vincent van Gogh gallery wall">
+      <div class="wall-col wall-col-far-left">
+        <figure class="wall-frame frame-oak">
+          <div class="frame-mat">
+            <img src="assets/images/wall/the_hill_of_montmartre.png" alt="The Hill of Montmartre" loading="lazy">
+          </div>
+          <figcaption class="frame-caption">
+            <span>The Hill of Montmartre</span>
+            <span class="mono">1886</span>
+          </figcaption>
+        </figure>
+
+        <figure class="wall-frame frame-gallery">
+          <div class="frame-mat">
+            <img src="assets/images/wall/potato_eaters.png" alt="The Potato Eaters" loading="lazy">
+          </div>
+          <figcaption class="frame-caption">
+            <span>The Potato Eaters</span>
+            <span class="mono">1885</span>
+          </figcaption>
+        </figure>
+
+        <figure class="wall-frame frame-oak frame-inset-left">
+          <div class="frame-mat">
+            <img src="assets/images/wall/edge_of_wood.png" alt="Edge of a Wood" loading="lazy">
+          </div>
+          <figcaption class="frame-caption">
+            <span>Edge of a Wood</span>
+            <span class="mono">1882</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="wall-col wall-col-inner-left">
+        <figure class="wall-frame frame-oak">
+          <div class="frame-mat">
+            <img src="assets/images/wall/starry_nights.png" alt="The Starry Night" loading="lazy">
+          </div>
+          <figcaption class="frame-caption">
+            <span>The Starry Night</span>
+            <span class="mono">1889</span>
+          </figcaption>
+        </figure>
+
+        <figure class="wall-frame frame-gallery">
+          <div class="frame-mat">
+            <img src="assets/images/wall/terrace-cafe.png" alt="Cafe Terrace at Night" loading="lazy">
+          </div>
+          <figcaption class="frame-caption">
+            <span>Café Terrace at Night</span>
+            <span class="mono">1888</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="wall-col wall-col-center">
+        <div class="wall-pair">
+          <figure class="wall-frame frame-oak">
+            <div class="frame-mat">
+              <img src="assets/images/wall/almond_vine.png" alt="Almond Blossom" loading="lazy">
+            </div>
+            <figcaption class="frame-caption">
+              <span>Almond Blossom</span>
+              <span class="mono">1890</span>
+            </figcaption>
+          </figure>
+
+          <figure class="wall-frame frame-gallery">
+            <div class="frame-mat">
+              <img src="assets/images/wall/sunflowers.png" alt="Sunflowers" loading="lazy">
+            </div>
+            <figcaption class="frame-caption">
+              <span>Sunflowers</span>
+              <span class="mono">1888</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <figure class="wall-frame frame-hero">
+          <div class="frame-mat">
+            <img src="assets/images/wall/self_potrait.png" alt="Vincent van Gogh Self-Portrait">
+          </div>
+          <figcaption class="frame-caption">
+            <span>Self-Portrait</span>
+            <span class="mono">1889</span>
+          </figcaption>
+        </figure>
+
+        <div class="wall-pair">
+          <figure class="wall-frame frame-oak">
+            <div class="frame-mat">
+              <img src="assets/images/wall/bedroom.png" alt="The Bedroom" loading="lazy">
+            </div>
+            <figcaption class="frame-caption">
+              <span>The Bedroom</span>
+              <span class="mono">1888</span>
+            </figcaption>
+          </figure>
+
+          <figure class="wall-frame frame-oak">
+            <div class="frame-mat">
+              <img src="assets/images/wall/roses.png" alt="Roses" loading="lazy">
+            </div>
+            <figcaption class="frame-caption">
+              <span>Roses</span>
+              <span class="mono">1890</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="wall-col wall-col-inner-right">
+        <figure class="wall-frame frame-gallery">
+          <div class="frame-mat">
+            <img src="assets/images/wall/iris.png" alt="Irises" loading="lazy">
+          </div>
+          <figcaption class="frame-caption">
+            <span>Irises</span>
+            <span class="mono">1889</span>
+          </figcaption>
+        </figure>
+
+        <figure class="wall-frame frame-oak">
+          <div class="frame-mat">
+            <img src="assets/images/wall/starry_night2.png" alt="Starry Night Over the Rhone" loading="lazy">
+          </div>
+          <figcaption class="frame-caption">
+            <span>Starry Night Over the Rhône</span>
+            <span class="mono">1888</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="wall-col wall-col-far-right">
+        <figure class="wall-frame frame-gallery">
+          <div class="frame-mat">
+            <img src="assets/images/wall/sea_scape.png" alt="Seascape near Les Saintes-Maries-de-la-Mer" loading="lazy">
+          </div>
+          <figcaption class="frame-caption">
+            <span>Seascape</span>
+            <span class="mono">1888</span>
+          </figcaption>
+        </figure>
+
+        <figure class="wall-frame frame-gallery">
+          <div class="frame-mat">
+            <img src="assets/images/wall/meadow_flowerrs.png" alt="Meadow Flowers" loading="lazy">
+          </div>
+          <figcaption class="frame-caption">
+            <span>Meadow Flowers</span>
+            <span class="mono">1888</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
 
   <script src="js/nav.js"></script>
