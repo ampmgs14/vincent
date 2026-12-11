@@ -279,87 +279,52 @@ hr {
 
 .gallery-wall {
   display: grid;
-  grid-template-columns: 1.05fr 1.65fr 2.25fr 1.65fr 1.05fr;
-  gap: clamp(0.75rem, 1.6vw, 1.35rem);
+  grid-template-columns: 1fr 1.618fr 2.25fr 1.618fr 1fr;
+  gap: clamp(0.85rem, 1.5vw, 1.35rem);
   align-items: center;
 }
 
 .wall-col {
   display: flex;
   flex-direction: column;
-  gap: clamp(0.75rem, 1.6vw, 1.35rem);
-}
-
-.wall-col-far-left {
-  padding-top: 2.5rem;
-}
-
-.wall-col-inner-left {
-  padding-top: 1.25rem;
-}
-
-.wall-col-inner-right {
-  padding-top: 0.5rem;
-}
-
-.wall-col-far-right {
-  padding-top: 3.25rem;
+  gap: clamp(0.85rem, 1.5vw, 1.35rem);
 }
 
 .wall-pair {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: clamp(0.65rem, 1.4vw, 1.15rem);
-  align-items: end;
-}
-
-.wall-col-center > .wall-pair:last-child {
-  align-items: start;
+  gap: clamp(0.75rem, 1.3vw, 1.15rem);
+  align-items: stretch;
 }
 
 .wall-frame {
   position: relative;
-  background-color: #ffffff;
+  background-color: #fbfaf7;
+  border: 5px solid #231f1b;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 12px 28px rgba(0, 0, 0, 0.12),
+    0 3px 8px rgba(0, 0, 0, 0.07);
   transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
-.frame-oak {
-  border: 6px solid #c9b296;
-  box-shadow:
-    inset 0 0 0 1px rgba(92, 68, 42, 0.2),
-    0 10px 24px rgba(0, 0, 0, 0.11),
-    0 2px 6px rgba(0, 0, 0, 0.06);
-}
-
-.frame-gallery {
-  border: 6px solid #eceae4;
-  box-shadow:
-    inset 0 0 0 1px rgba(0, 0, 0, 0.08),
-    0 10px 24px rgba(0, 0, 0, 0.1),
-    0 2px 6px rgba(0, 0, 0, 0.05);
-}
-
 .frame-hero {
-  border: 8px solid #f0eee8;
+  border: 7px solid #1b1815;
   box-shadow:
-    inset 0 0 0 1px rgba(0, 0, 0, 0.09),
-    0 16px 36px rgba(0, 0, 0, 0.14),
-    0 4px 10px rgba(0, 0, 0, 0.07);
-}
-
-.frame-inset-left {
-  width: 86%;
-  align-self: flex-end;
+    inset 0 0 0 1px rgba(255, 255, 255, 0.1),
+    0 20px 44px rgba(0, 0, 0, 0.18),
+    0 5px 14px rgba(0, 0, 0, 0.09);
 }
 
 .frame-mat {
-  padding: clamp(6px, 0.8vw, 12px);
+  padding: clamp(6px, 0.75vw, 11px);
   background-color: #fbfaf7;
   overflow: hidden;
+  height: 100%;
 }
 
 .frame-hero .frame-mat {
-  padding: clamp(10px, 1.2vw, 18px);
+  padding: clamp(10px, 1.15vw, 16px);
 }
 
 .frame-mat img {
@@ -370,12 +335,16 @@ hr {
   transition: transform 0.55s ease;
 }
 
+.wall-pair .frame-mat img {
+  height: 100%;
+}
+
 .wall-frame:hover {
   transform: translateY(-4px);
   z-index: 5;
   box-shadow:
-    0 18px 36px rgba(0, 0, 0, 0.16),
-    0 4px 12px rgba(0, 0, 0, 0.08);
+    0 22px 42px rgba(0, 0, 0, 0.2),
+    0 6px 14px rgba(0, 0, 0, 0.1);
 }
 
 .wall-frame:hover .frame-mat img {
@@ -386,7 +355,7 @@ hr {
   position: absolute;
   inset: auto 0 0 0;
   padding: 1.5rem 0.85rem 0.65rem;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0));
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
   color: #ffffff;
   font-family: var(--font-sans);
   font-size: 0.82rem;
@@ -410,32 +379,22 @@ hr {
 
 @media (max-width: 1024px) {
   .gallery-wall {
-    grid-template-columns: 1fr 1.6fr 1fr;
-    align-items: start;
+    grid-template-columns: 1fr 1.618fr 1fr;
+    align-items: center;
   }
 
   .wall-col-far-left,
   .wall-col-far-right {
     grid-column: 1 / -1;
     flex-direction: row;
-    padding-top: 0;
     justify-content: center;
+    align-items: center;
   }
 
   .wall-col-far-left .wall-frame,
   .wall-col-far-right .wall-frame {
     flex: 1;
-    max-width: 280px;
-  }
-
-  .frame-inset-left {
-    width: auto;
-    align-self: auto;
-  }
-
-  .wall-col-inner-left,
-  .wall-col-inner-right {
-    padding-top: 1.5rem;
+    max-width: 260px;
   }
 }
 
@@ -452,18 +411,19 @@ hr {
   .wall-col-inner-right {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    padding-top: 0;
+    align-items: center;
   }
 
   .wall-col-far-left,
   .wall-col-far-right {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    align-items: center;
   }
 
   .wall-col-far-left .wall-frame:last-child {
     grid-column: 1 / -1;
-    max-width: 75%;
+    max-width: 72%;
     margin: 0 auto;
   }
 }
